@@ -180,19 +180,25 @@ const SKILL_CATEGORIES: SkillCategory[] = [
     id: "sk-1",
     number: "01",
     title: "Laboratory Techniques",
-    skills: ["Cell Culture Setup", "Immunofluorescence (IF)", "Immunocytochemistry (ICC)", "Fluorescence Microscopy", "Real-Time PCR", "Immunohistochemistry (IHC)", "Mammalian Cell Handling", "Tissue Histopathology"]
+    skills: ["Immunofluorescence", "Use of Fluorescence Microscope", "Cell Culturing", "Western Blot"]
   },
   {
     id: "sk-2",
     number: "02",
-    title: "Computational and Systems",
-    skills: ["R Studio/ ggplot2", "Python Scripting", "Linux / Unix", "RNA-seq Analysis", "Chip-seq Analysis"]
+    title: "Protein Synthesis",
+    skills: ["Cell-free protein synthesis", "In vitro transcription/translation (IVTT)"]
   },
   {
     id: "sk-3",
     number: "03",
-    title: "Professional and Scientific",
-    skills: ["Scientific Writing", "Data Analysis", "Research Methodology Design", "Academic Presentation", "Interdisciplinary Collaboration"]
+    title: "DNA and Molecular method",
+    skills: ["DNA affinity purification sequencing (DAP-seq)", "Transcription factor–DNA binding assays", "PCR, Gibson Assembly cloning and gene construction"]
+  },
+  {
+    id: "sk-4",
+    number: "04",
+    title: "Bioinformatics Tools",
+    skills: ["R Studio / ggplot2", "Python scripting", "Linux / Unix", "RNA-seq analysis", "ChIP-seq analysis"]
   }
 ];
 
@@ -885,13 +891,13 @@ export default function App() {
             </div>
             <div className="lg:col-span-4">
               <p className="text-sm text-slate-500 font-sans leading-relaxed">
-                A combination of wet-lab molecular biology, computational data analysis and peer scientific synthesis.
+                Hands-on laboratory experience in molecular biology, imaging and DNA-binding analysis.
               </p>
             </div>
           </div>
 
           {/* HORIZONTAL SKILL BOX CARDS */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
             {SKILL_CATEGORIES.map(cat => (
               <div 
                 key={cat.id}
@@ -1089,8 +1095,8 @@ export default function App() {
                     <a href="mailto:sofiagounaki12345@gmail.com" className="block text-slate-755 hover:text-violet-700 hover:underline font-bold">
                       sofiagounaki12345@gmail.com
                     </a>
-                    <a href="mailto:sofia.founaki.0984@student.uu.se" className="block text-slate-755 hover:text-violet-700 hover:underline font-bold">
-                      sofia.founaki.0984@student.uu.se
+                    <a href="mailto:sofia.gounaki.0984@student.uu.se" className="block text-slate-755 hover:text-violet-700 hover:underline font-bold">
+                      sofia.gounaki.0984@student.uu.se
                     </a>
                   </div>
                 </div>
